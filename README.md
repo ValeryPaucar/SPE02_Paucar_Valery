@@ -1,4 +1,4 @@
-# SPE03_Paucar_Valery - Algoritmo Round Robin
+# SPE02_Paucar_Valery - Algoritmo Round Robin
 ## Compilación y ejecución
 ### 1. Ejemplo modelo (q = 3)
 
